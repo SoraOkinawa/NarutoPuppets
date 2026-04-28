@@ -1,0 +1,6 @@
+name: NarutoPuppets
+version: '${version}'
+
+main: fr.soraokinawa.narutoPuppets.NarutoPuppets
+api-version: '1.21.1'
+load: POSTWORLD
